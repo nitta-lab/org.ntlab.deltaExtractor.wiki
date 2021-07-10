@@ -15,7 +15,7 @@ Put the downloaded JAR files into %ECLIPSE_HOME/dropins/plugins folder.
 # How to Use
 1. Launch the Eclipse platform with the plug-ins.
 2. Open the perspective `Trace Debugger (Forward)` or `Trace Debugger (Reverse)`.
-3. Open a trace file collected by our trace analysis platform (see [Quick Guide](https://github.com/nitta-lab/org.ntlab.traceAnalysisPlatform/wiki/Trace-Analysis-Platform-Quick-Guide)).
+3. Open a trace file collected by our trace analysis platform (see [Quick Guide](https://github.com/nitta-lab/org.ntlab.traceAnalysisPlatform/wiki/Trace-Analysis-Platform-Quick-Guide) to collect trace files).
 4. Import the breakpoints placed on the Eclipse's debugger.
 5. Debug the trace.
 ***
