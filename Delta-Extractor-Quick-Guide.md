@@ -3,9 +3,9 @@ Delta extractor that is available on a trace-based debugger. The trace-based deb
 ***
 # Getting Started
 1. Installing the Eclipse platform<br>
-Since this implementation of delta extractor was implemented as an Eclipse plug-in, first, the Eclipse platform is needed on your machine.
+Since this implementation of delta extractor is as an Eclipse plug-in, first, the Eclipse platform is needed on your machine.
 2. Downloading two plug-ins<br>
-Since the delta extractor plug-in was developed by extending the trace analysis platform plug-in, both plug-ins are needed. 
+Since the delta extractor plug-in was developed by extending our trace analysis platform plug-in, both plug-ins are needed. 
 The latest version of the delta extractor plug-in is available [here](https://github.com/nitta-lab/org.ntlab.traceAnalysisPlatform/releases).
 The latest version of the trace analysis platform plug-in is available [here](https://github.com/nitta-lab/org.ntlab.deltaExtractor/releases).
 3. Installing the plug-ins<br>
@@ -13,5 +13,9 @@ Put the downloaded JAR files into %ECLIPSE_HOME/dropins/plugins folder.
 
 ***
 # How to Use
-1. Launch the Eclipse platform with the plug-in.
+1. Launch the Eclipse platform with the plug-ins.
+2. Open the perspective `Trace Debugger (Forward)` or `Trace Debugger (Reverse)`.
+3. Open a trace file collected by [our trace analysis platform](https://github.com/nitta-lab/org.ntlab.traceAnalysisPlatform/wiki/Trace-Analysis-Platform-Quick-Guide).
+4. Import the breakpoints placed on the Eclipse's debugger.
+5. Debug the trace.
 ***
