@@ -20,6 +20,8 @@ Put the downloaded JAR files into %ECLIPSE_HOME/dropins/plugins folder.
 ![open](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/open_trace_file.jpg)<br>
 4. Import the breakpoints placed on the Eclipse's debugger.<br>
 ![import](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/import_breakpoints.jpg)<br>
-5. Debug the trace.
+5. Start Debugging.
 ![debug](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/start_debugging.jpg)<br>
+6. The current execution point cane be controlled by step forward and ste back actions.
+![control](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/debugging_control.jpg)<br>
 ***
