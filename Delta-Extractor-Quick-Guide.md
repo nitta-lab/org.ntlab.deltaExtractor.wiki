@@ -24,4 +24,6 @@ Put the downloaded JAR files into %ECLIPSE_HOME/dropins/plugins folder.
 ![debug](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/start_debugging.jpg)<br>
 6. The execution is suspended at a breakpoint and the execution point can be transferred step by step in the forward and reverse directions.
 ![control](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/debugging_control.jpg)<br>
+7. Delta can be extracted on the variable view just after or before a field is updated or just before an object is added to a collection object.
+![delta](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/extract_delta.jpg)<br>
 ***
