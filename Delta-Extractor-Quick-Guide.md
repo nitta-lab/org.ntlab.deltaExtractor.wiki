@@ -22,6 +22,6 @@ Put the downloaded JAR files into %ECLIPSE_HOME/dropins/plugins folder.
 ![import](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/import_breakpoints.jpg)<br>
 5. Start Debugging.
 ![debug](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/start_debugging.jpg)<br>
-6. The current execution point cane be controlled by step forward and ste back actions.
+6. The execution is suspended at a breakpoint and the execution point can be transferred step by step in the forward and reverse directions.
 ![control](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/debugging_control.jpg)<br>
 ***
