@@ -26,6 +26,6 @@ Put the downloaded JAR files into %ECLIPSE_HOME/dropins/plugins folder.
 ![control](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/debugging_control.jpg)<br>
 7. Delta can be extracted from `Variable view` just before or after a field is updated or just before an object is added to a collection object.
 ![delta](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/extract_delta.jpg)<br>
-8. The current execution point can be backed to the point where the current value of a field was stored.<br>
+8. The current execution point can be backed to the point where the current value of a field was stored or where an object get from a collection object was added to the collection object.<br>
 ![delta](https://github.com/nitta-lab/org.ntlab.deltaExtractor/wiki/images/back_to_value_stored.jpg)<br>
 ***
